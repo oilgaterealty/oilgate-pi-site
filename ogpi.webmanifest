@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "Oilgate Property Intelligence",
+  "short_name": "OGPI",
+  "description": "Oilgate Property Intelligence",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e1ece5",
+  "theme_color": "#142c20",
+  "icons": [
+    { "src": "./brand/favicons/ogpi-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./brand/favicons/ogpi-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./brand/favicons/ogpi-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
